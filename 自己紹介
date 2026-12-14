@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>指田 克己 | Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <!-- メインプロフィール -->
+    <header class="hero">
+      <p class="en-title">ENGINEER PORTFOLIO</p>
+      <h1>指田 克己</h1>
+      <p class="catchcopy">
+        技術職で培った経験を活かし、<br>
+        効率性と正確性を追求するエンジニアへ。
+      </p>
+      <span class="location">神奈川県出身</span>
+    </header>
+
+    <!-- 経歴 -->
+    <section class="section">
+      <p class="section-number">01 / CAREER</p>
+      <h2>これまでの経験</h2>
+      <p class="career-year">TECHNICAL WORKER / 5 YEARS</p>
+      <p>
+        技術職として5年間、自社製品の保守・運用を中心に、
+        新規顧客への機器設置や施工管理、
+        製品の納品および取り扱い説明などを経験してきました。
+      </p>
+      <p>
+        製品の安定した運用を支える業務や、
+        お客様と直接関わる業務を通じて、
+        技術面だけでなく相手の立場に立って対応することの
+        大切さを学びました。
+      </p>
+    </section>
+
+    <!-- 志望理由 -->
+    <section class="section">
+      <p class="section-number">02 / MOTIVATION</p>
+      <h2>エンジニアを志望する理由</h2>
+      <p>
+        私がエンジニアを志望した理由は、
+        プログラミングを活用して日々の作業を効率化し、
+        正確性を高めたいと考えたからです。
+      </p>
+      <p>
+        私は、同じ作業を繰り返したり、
+        時間をかけて手作業で行ったりする際に、
+        もっと簡単にできる方法はないかと考える性格です。
+      </p>
+      <p>
+        手作業では確認漏れやケアレスミスが発生することもあるため、
+        プログラミングによって作業を自動化し、
+        ミスを減らして正確に業務を進められることに魅力を感じました。
+      </p>
+      <p>
+        将来的には、日常や仕事の中にある不便や課題を見つけ、
+        効率性と正確性を高められる仕組みを作れる
+        エンジニアを目指しています。
+      </p>
+    </section>
+
+    <!-- 長所 -->
+    <section class="section">
+      <p class="section-number">03 / STRENGTH</p>
+      <h2>自身の長所</h2>
+      <h3>目標に対する行動力</h3>
+      <p>
+        私の長所は、目標に向かって素早く行動できるところです。
+        やりたいことや達成したい目標が決まると、
+        まずは自分で考え、必要な情報を集めながら
+        積極的に行動に移すことができます。
+      </p>
+    </section>
+
+    <!-- 短所 -->
+    <section class="section">
+      <p class="section-number">04 / IMPROVEMENT</p>
+      <h2>自身の短所</h2>
+      <h3>確認不足になりやすいところ</h3>
+      <p>
+        私の短所は、早く物事を進めようとするあまり、
+        マニュアルを読んでいても一部の確認が
+        漏れてしまうことがある点です。
+      </p>
+      <p>
+        現在は、作業を急ぐだけでなく、
+        一つひとつの手順を確認し、
+        最後に見直しを行うことを意識して改善に取り組んでいます。
+      </p>
+    </section>
+
+    <!-- 最後のメッセージ -->
+    <footer>
+      <p class="footer-title">THANK YOU FOR READING</p>
+      <p>最後までご覧いただき、ありがとうございます。</p>
+      <p class="copyright">© 2026 Katsuki Sashida</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
